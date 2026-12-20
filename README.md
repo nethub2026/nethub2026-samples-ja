@@ -14,4 +14,8 @@ C# / .NET / GitHub 関連テーマを中心に提供します。各テーマフ�
 | JavaとC#のSAST・DAST入門 | [YouTube](https://youtu.be/hpNOtxVqJWA) | [sast-dast-java-csharp](./sast-dast-java-csharp) |
 | GitHub Actionsセキュリティ総まとめ | [YouTube](https://youtu.be/4f6QTFoENZI) | [github-actions-secrets](./github-actions-secrets) |
 | AIエージェント実務活用法 | [YouTube](https://youtu.be/a6IuZZwwlr4) | [ai-agent-productivity](./ai-agent-productivity) |
-| GCPクラウド移行シリーズ（WPF+Java） | [YouTube](https://youtu.be/YtZnQM0kDjk) | [gcp-migration-wpf-java](./gcp-migration-wpf-java) |
+| GCPクラウド移行 第1回（WPF+Java） | [YouTube](https://youtu.be/YtZnQM0kDjk) | [gcp-migration-wpf-java](./gcp-migration-wpf-java) |
+| GCPクラウド移行 第2回: Cloud Run・Cloud SQL設計 | [YouTube](https://youtu.be/GpUPjebrAHg) | [gcp-migration-wpf-java](./gcp-migration-wpf-java) |
+| GCPクラウド移行 第3回: Docker・Cloud Runデプロイとカットオーバー | [YouTube](https://youtu.be/bQfSiwisQDw) | [gcp-migration-wpf-java](./gcp-migration-wpf-java) |
+| GCPクラウド移行 第4回: 運用・コスト・ロールバック | [YouTube](https://youtu.be/JUJ1zIzy4YU) | [gcp-migration-wpf-java](./gcp-migration-wpf-java) |
+| Even Realities G2 スマートグラス アプリ開発シリーズ第1回 | [YouTube](https://youtu.be/RXWfyKpHPUw) | [even-realities-g2](./even-realities-g2) |
