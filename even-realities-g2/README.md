@@ -18,6 +18,6 @@ Even Realities G2スマートグラスでどんなアプリが作れて、何に
 
 眼鏡なしでPC上にシミュレーターを起動し、576x288の緑画面に文字を表示して、クリックのたびに数字が増えるカウンターアプリを完成させる実習です。
 
-- 第2回動画: https://youtu.be/7PRe6h6Juak
+- 第2回動画: https://youtu.be/mDKZ3toko90
 - サンプルコード: [ep2-hello-world](./ep2-hello-world) — 実行方法、学べること、よくあるエラー4つ、注意点は同フォルダのREADMEに詳しくまとめました。
 - 核心: グローバルツールとSDKの使い分け、waitForEvenAppBridgeのawait、isEventCapture: 1、タップはsysEvent、ダブルタップ終了確認ダイアログ（モード1）必須。

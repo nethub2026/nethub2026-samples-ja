@@ -3,7 +3,7 @@
 スマートグラス アプリ開発シリーズ第2回の実習コードです。眼鏡なしでPC上にシミュレーターを起動し、576×288の緑画面に文字を表示して、クリックのたびに数字が増えるカウンターアプリを完成させます。
 
 - 第1回動画: https://youtu.be/RXWfyKpHPUw
-- 第2回動画: https://youtu.be/7PRe6h6Juak
+- 第2回動画: https://youtu.be/mDKZ3toko90
 - 公式ドキュメント: https://hub.evenrealities.com/docs/get-started/quickstart/first-app
 
 ## このサンプルで学べること
