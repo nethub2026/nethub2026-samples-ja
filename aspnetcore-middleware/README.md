@@ -77,7 +77,7 @@ APIキー検査を`IMiddleware`ベース（`Middleware/ApiKeyMiddleware.cs`）�
 
 ## 実行
 
-必要なもの: .NET 8 SDK
+必要なもの: .NET 10 SDK
 
 ```bash
 cd aspnetcore-middleware
